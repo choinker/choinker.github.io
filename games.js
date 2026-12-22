@@ -11,6 +11,15 @@ const GAMES = [
     versions: [['v1', 'heavy-water/v1/'], ['GitHub', 'https://github.com/choinker/choinker.github.io']],
   },
   {
+    name: 'Displacement Series',
+    pitch: 'Ride a sealed train between two safe zones and look out at the people who live in between. About 90 seconds.',
+    needs: 'Computer with a keyboard, mouse and good graphics. 210 MB download.',
+    play: 'displacement-series-builds/',
+    art: 'art/displacement-series.jpg',
+    alt: 'View from inside a train carriage of a crowd shouting behind a chain-link fence',
+    versions: [],
+  },
+  {
     name: 'Dead Mileage',
     pitch: 'Drive an armored rig through a desert village overrun by the dead. Speed keeps you alive, fuel forces you to stop. Last until dawn.',
     needs: 'Computer with a keyboard or gamepad. Browser builds are solo.',
