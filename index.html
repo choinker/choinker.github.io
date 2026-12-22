@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Choinker playtests</title>
+<meta name="description" content="Game concepts to play in your browser and pick apart.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Choinker playtests"><meta property="og:description" content="Game concepts to play in your browser and pick apart."><meta property="og:image" content="https://choinker.github.io/art/heavy-water.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+:root{color-scheme:light;--paper:#ffd23e;--ink:#17130a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif}
+header,main,footer{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+header{padding-block:clamp(28px,5vw,60px) clamp(20px,3vw,36px);display:flex;flex-wrap:wrap;gap:12px 48px;align-items:end;justify-content:space-between}
+h1,h2{margin:0;font-stretch:118%;font-weight:780;letter-spacing:-.02em;line-height:1.02;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,60px)}h2{font-size:clamp(26px,3.2vw,40px)}p{margin:0;max-width:46ch}
+main{display:grid;gap:clamp(18px,3vw,36px)}
+article{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:var(--ink);color:#fff8e2;border-radius:6px;overflow:hidden}
+article img{width:100%;height:100%;min-height:240px;object-fit:cover;display:block}
+.t{padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;gap:14px;justify-content:center}
+.n{font-size:15px;color:#d8cda9}.v{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px}.v a{color:inherit;padding-block:10px;text-underline-offset:4px}
+.play{align-self:start;background:var(--paper);color:var(--ink);font-weight:700;font-size:18px;text-decoration:none;padding:14px 28px;border-radius:4px}.play:hover{background:#fff}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}footer{padding-block:clamp(28px,4vw,52px)}
+@media(max-width:760px){article{grid-template-columns:minmax(0,1fr)}article img{height:auto;min-height:0;aspect-ratio:16/9}}
+</style></head><body>
+<header><h1>Choinker playtests</h1><p>Game concepts to play in your browser. They're unfinished, so tell me what's fun, what's confusing and where you quit.</p></header>
+<main id="games"><noscript><p><a href="heavy-water/">Heavy water</a><br><a href="the-last-stand-builds/">Last Stand at Fort Hollow</a></p></noscript></main>
+<footer><p>When you report something, include the game, the version and your browser.</p></footer>
+<script src="games.js"></script>
+<script>
+document.getElementById('games').innerHTML=GAMES.map(g=>`<article><img src="${g.art}" alt="${g.alt}"><div class="t"><h2>${g.name}</h2><p>${g.pitch}</p><p class="n">Needs: ${g.needs}</p><a class="play" href="${g.play}" aria-label="Play ${g.name}">Play</a><div class="v">${g.versions.map(([l,u])=>`<a href="${u}" aria-label="${g.name}, ${l}">${l}</a>`).join('')}</div></div></article>`).join('');
+</script>
+</body></html>
