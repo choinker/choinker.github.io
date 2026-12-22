@@ -17,7 +17,7 @@ const GAMES = [
     play: 'dead-mileage-builds/',
     art: 'art/dead-mileage.jpg',
     alt: 'An armored rig driving across bright desert sand with zombies chasing it',
-    versions: [['Pick a build', 'dead-mileage-builds/'], ['Store page mockup', 'dead-mileage-builds/store.html'], ['GitHub', 'https://github.com/choinker/dead-mileage-builds']],
+    versions: [['Pick a build', 'dead-mileage-builds/']],
   },
   {
     name: 'Last Stand at Fort Hollow',
